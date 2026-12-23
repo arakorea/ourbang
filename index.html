@@ -1483,6 +1483,14 @@ button,a{touch-action:manipulation}
 </style>
 
 <link rel="stylesheet" href="assets/css/ourbang-nav.css"/>
+<style id="kingdom-gateway-style">
+.kingdom-gateway{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px max(24px,calc((100vw - 1320px)/2));background:linear-gradient(108deg,#20190f,#0c0d10 80%);border-bottom:1px solid #6c5535;color:#f6e9cf}
+.kingdom-gateway h1{font:500 clamp(20px,3vw,34px)/1.1 Georgia,serif;letter-spacing:.075em;margin:0 0 9px}
+.kingdom-gateway p{font-size:14px;line-height:1.6;color:#d3c9b4;margin:0}
+.kingdom-gateway-link{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;min-height:48px;padding:12px 24px;background:#d7b67c;color:#1c150d!important;text-decoration:none;font-size:14px;font-weight:750;border-radius:5px}
+.kingdom-gateway-link:hover,.kingdom-gateway-link:focus-visible{background:#f0d49e}
+@media(max-width:660px){.kingdom-gateway{align-items:flex-start;flex-direction:column;gap:14px;padding:20px 18px}.kingdom-gateway-link{width:100%}.kingdom-gateway p{font-size:13px}}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -1490,6 +1498,7 @@ button,a{touch-action:manipulation}
 <a class="brand" href="./">OURBANG</a>
 <nav aria-label="Primary" class="links">
 <a class="active" data-en="HOME" data-ko="홈" href="./">HOME</a>
+<a data-en="KINGDOM" data-ko="왕국" href="https://kingdom.ourbang.com/">KINGDOM</a>
 <a data-en="COLLECTIONS" data-ko="컬렉션" href="explore">COLLECTIONS</a>
 <a data-en="STUDIO" data-ko="스튜디오" href="create">STUDIO</a>
 <a data-en="LIVE" data-ko="라이브" href="live">LIVE</a>
@@ -1511,6 +1520,7 @@ button,a{touch-action:manipulation}
 </header>
 <div class="mobilePanel" id="mobilePanel">
 <a data-en="HOME" data-ko="홈" href="./">HOME</a>
+<a data-en="KINGDOM" data-ko="왕국" href="https://kingdom.ourbang.com/">KINGDOM</a>
 <a data-en="COLLECTIONS" data-ko="컬렉션" href="explore">COLLECTIONS</a>
 <a data-en="STUDIO" data-ko="스튜디오" href="create">STUDIO</a>
 <a data-en="LIVE" data-ko="라이브" href="live">LIVE</a>
@@ -1518,6 +1528,13 @@ button,a{touch-action:manipulation}
 <a data-en="CONTACT" data-ko="문의" href="contact">CONTACT</a>
 </div>
 <main>
+<section class="kingdom-gateway" aria-label="OURBANG KINGDOM">
+<div class="kingdom-gateway-copy">
+<h1>OURBANG KINGDOM</h1>
+<p data-en="Explore the royal plaza, ICEKING Museum and AKFF Royal Cinema." data-ko="왕국의 중앙 광장, ICEKING 박물관과 AKFF 왕립 극장을 둘러보세요.">왕국의 중앙 광장, ICEKING 박물관과 AKFF 왕립 극장을 둘러보세요.</p>
+</div>
+<a class="kingdom-gateway-link" data-en="Enter the Kingdom →" data-ko="왕국 입장 →" href="https://kingdom.ourbang.com/">왕국 입장 →</a>
+</section>
 <section aria-label="OURBANG six room orbit" class="obx-shell" id="ourbangOrbit">
 <canvas aria-label="Interactive six room digital twin" class="obx-canvas" id="obxCanvas"></canvas><div class="obx-exploreHint" id="obxExploreHint" aria-hidden="true"><span>‹</span><b>DRAG TO EXPLORE</b><span>›</span></div>
 <div aria-hidden="true" class="obx-shade"></div>
@@ -1584,6 +1601,9 @@ button,a{touch-action:manipulation}
 
   const text = {
     ja: {
+      'KINGDOM': '王国',
+      'Explore the royal plaza, ICEKING Museum and AKFF Royal Cinema.': '王国の中央広場、ICEKING博物館、AKFF王立映画館を巡りましょう。',
+      'Enter the Kingdom →': '王国へ入る →',
       'ALL ITEMS': 'すべてのアイテム',
       'ALL': 'すべて',
       'ART · PERFORMANCE · ARCHIVE': 'アート · パフォーマンス · アーカイブ',
@@ -1717,6 +1737,9 @@ button,a{touch-action:manipulation}
       '← BACK TO STUDIO': '← STUDIOへ戻る'
     },
     zh: {
+      'KINGDOM': '王国',
+      'Explore the royal plaza, ICEKING Museum and AKFF Royal Cinema.': '探索王国中央广场、ICEKING博物馆和AKFF皇家影院。',
+      'Enter the Kingdom →': '进入王国 →',
       'ALL ITEMS': '全部项目',
       'ALL': '全部',
       'ART · PERFORMANCE · ARCHIVE': '艺术 · 演出 · 档案',
