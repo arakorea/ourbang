@@ -1,13 +1,23 @@
 {
-  "isLive": false,
-  "liveCount": 0,
-  "streams": [],
-  "checkedAt": "2027-01-01T07:17:30.604009Z",
-  "videoId": "",
-  "title": "",
-  "channelKey": "",
-  "channelName": "",
-  "channelUrl": "",
-  "videoUrl": "",
-  "embedUrl": ""
+  "isLive": true,
+  "liveCount": 1,
+  "streams": [
+    {
+      "channelKey": "akenm",
+      "channelName": "AK ENM",
+      "channelUrl": "https://www.youtube.com/@akenm79",
+      "videoId": "EgTqqC10xsY",
+      "videoUrl": "https://www.youtube.com/watch?v=EgTqqC10xsY",
+      "embedUrl": "https://www.youtube.com/embed/EgTqqC10xsY",
+      "title": "OURBANG to ARA KOREA"
+    }
+  ],
+  "checkedAt": "2027-01-01T15:55:02.800179Z",
+  "videoId": "EgTqqC10xsY",
+  "title": "OURBANG to ARA KOREA",
+  "channelKey": "akenm",
+  "channelName": "AK ENM",
+  "channelUrl": "https://www.youtube.com/@akenm79",
+  "videoUrl": "https://www.youtube.com/watch?v=EgTqqC10xsY",
+  "embedUrl": "https://www.youtube.com/embed/EgTqqC10xsY"
 }
